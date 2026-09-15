@@ -1,7 +1,7 @@
-# Supreme Robot Archiver - README
+# Code Ararh Protocol - README
 
 ## 📋 Overview
-The **Supreme Robot Archiver** is a premium, license-protected web content archival tool for authorized users only.
+The **Code Ararh Protocol** is a premium, license-protected web content archival tool for authorized users only.
 
 ## ✅ Features
 - 🔐 License-based access control with multiple tiers
@@ -48,16 +48,16 @@ cp .env.example .env
 
 | Key | Tier | Access |
 |-----|------|--------|
-| `SUPREME-OWNER-KEY` | Owner | Full control (Creator only) |
-| `SUPREME-123-KEY` | Personal | Single user |
-| `SUPREME-456-KEY` | Team | Small teams |
-| `SUPREME-789-KEY` | Enterprise | Organization-wide |
+| `ARARH-OWNER-KEY` | Owner | Full control (Creator only) |
+| `ARARH-123-KEY` | Personal | Single user |
+| `ARARH-456-KEY` | Team | Small teams |
+| `ARARH-789-KEY` | Enterprise | Organization-wide |
 
 ## 🏃 Usage
 
 ```bash
 # Set your license key
-export ARCHIVER_LICENSE="SUPREME-OWNER-KEY"
+export ARARH_LICENSE="ARARH-OWNER-KEY"
 
 # Run the archiver
 python archiver.py
