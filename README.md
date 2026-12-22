@@ -115,6 +115,10 @@ For legitimate inquiries:
 - GitHub: https://github.com/jon052885/jon052885
 - Report violations through GitHub issues
 
+## Project Maintainer
+
+[@jon052885](https://github.com/jon052885)
+
 ---
 
 **COPYRIGHT (c) 2026 Salvador Jon-Jon Manongdo II**  
