@@ -65,9 +65,22 @@ python archiver.py
 
 ## 📁 Output
 Archived articles are saved to `archives/` directory with format:
-```
+
+```text
 archives/YYYYMMDD_HHMMSS_<hash>.txt
 ```
+
+## 🔄 Sync archive metadata into Copilot context
+
+Run this from a local checkout of this repository, with a local checkout of `Satoshi-main`:
+
+```bash
+python sync_archive_index.py --target /path/to/Satoshi-main
+```
+
+The script reads existing `archives/*.txt` files and creates or updates a clearly marked section in `Satoshi-main/MEMORY.md`. It transfers only each archive's title, source URL, filename timestamp, and content hash; it does not copy article text, use the network, or commit, push, or merge changes. The target must be a local `Satoshi-main` Git checkout containing `.github/copilot-instructions.md`.
+
+If no valid local archives exist, the script reports an error and leaves the target unchanged. Review the generated `MEMORY.md` and confirm you have the right to share its metadata before committing it. This indexes archived references; it does not synchronize Copilot conversation memory.
 
 ## 🔒 Security Features
 - ✅ Base64-encoded license keys
