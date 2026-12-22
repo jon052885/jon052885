@@ -68,6 +68,12 @@ class SyncArchiveIndexTests(unittest.TestCase):
 
         self.assertFalse((self.target_repo / "MEMORY.md").exists())
 
+    def test_no_archives_leaves_target_unchanged(self):
+        with self.assertRaises(SyncError):
+            sync_archive_index(self.archive_dir, self.target_repo)
+
+        self.assertFalse((self.target_repo / "MEMORY.md").exists())
+
 
 if __name__ == "__main__":
     unittest.main()
